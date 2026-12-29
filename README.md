@@ -2,7 +2,7 @@
 
 Linux distribution tuned for maximum framerate and minimum latency in games.
 
-Website: https://zbeura.github.io/Zbeura/
+Website: https://zbeura.github.io/
 
 ## Links
 
